@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChopBox Naija — Small Chops & Party Platters in Lagos</title>
+<meta name="description" content="Hot, crispy Nigerian small chops for parties and everyday chop. Puff puff, samosa, spring rolls, peppered wings, suya and zobo. Order on WhatsApp, delivered fresh in Lagos.">
+<meta name="theme-color" content="#0e3b2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e3b2e'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='30' fill='%23ffc53d' text-anchor='middle'%3EC%3C/text%3E%3Ccircle cx='48' cy='16' r='7' fill='%23e63946'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#menu">Skip to menu</a>
+
+<!-- TOP STRIP -->
+<div class="topstrip" role="note">
+  <span>🔥 Fresh from the fryer in Surulere, Lagos</span>
+  <span class="topstrip-sep" aria-hidden="true">•</span>
+  <span>Free delivery on orders over ₦50,000</span>
+  <span class="topstrip-sep" aria-hidden="true">•</span>
+  <span>Order before 2pm for same-day delivery</span>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="top">
+  <a class="brand" href="#top" aria-label="ChopBox Naija home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="12" fill="#0e3b2e"/><path d="M12 30c6-10 18-10 24 0" fill="none" stroke="#ffc53d" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="26" r="3.2" fill="#ffc53d"/><circle cx="24" cy="22" r="3.2" fill="#e63946"/><circle cx="30" cy="26" r="3.2" fill="#ffc53d"/><path d="M11 34h26" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-text">
+      <strong>CHOP<span>BOX</span></strong>
+      <small>N A I J A &nbsp;•&nbsp; LAGOS</small>
+    </span>
+  </a>
+
+  <nav class="nav" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#packs">Party Packs</a>
+    <a href="#how">How e dey work</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <div class="header-actions">
+    <a class="icon-btn hide-sm" href="https://wa.me/2348012345678" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+    </a>
+    <button class="cart-btn" id="cartOpenBtn" type="button" aria-haspopup="dialog" aria-controls="cartDrawer">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h15l-1.5 9H7L5 3H2"/><circle cx="9" cy="20" r="1.6" fill="currentColor" stroke="none"/><circle cx="17" cy="20" r="1.6" fill="currentColor" stroke="none"/></svg>
+      <span class="cart-label">My Chop Box</span>
+      <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-badge"><span class="dot-live" aria-hidden="true"></span> Frying fresh today · Surulere kitchen</p>
+        <h1 id="hero-title">No party<br><em>complete</em><br><span class="hl-red">without chop.</span></h1>
+        <p class="hero-sub">Puff puff wey dey puff, samosa wey dey crunch, peppered wings with real fire. Small chops and party trays made fresh in Lagos — order in minutes, rider brings am hot.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#menu">See Menu &amp; Prices</a>
+          <a class="btn btn-ghost" href="#packs">Party Packs <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="hero-trust">
+          <li><strong>4.9★</strong> from 800+ Lagos customers</li>
+          <li><strong>Same-day</strong> delivery in Lagos</li>
+          <li><strong>Pay on delivery</strong> or transfer</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <figure class="hero-photo">
+          <img src="assets/img/hero-puff.webp" alt="Golden Nigerian puff puff piled high in a bowl" width="1300" height="1300" fetchpriority="high">
+        </figure>
+        <div class="spin-badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">HOT &amp; FRESH • MADE IN LAGOS • CHOPBOX • </textPath></text></svg>
+          <span class="spin-centre">🔥</span>
+        </div>
+        <div class="hero-chip hero-chip-a"><strong>₦500</strong><span>for 5 puff puff</span></div>
+        <div class="hero-chip hero-chip-b"><span class="chip-emoji" aria-hidden="true">🛵</span><span><strong>Rider dey road</strong><small>avg. 45–75 mins in Lagos</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span>PUFF PUFF ✦</span><span>SAMOSA ✦</span><span>SPRING ROLLS ✦</span><span>PEPPERED WINGS ✦</span><span>SUYA SKEWERS ✦</span><span>DODO ✦</span><span>CHIN-CHIN ✦</span><span>CHILLED ZOBO ✦</span><span>PARTY TRAYS ✦</span><span>JOLLOF BOX ✦</span>
+    </div>
+  </div>
+
+  <!-- QUICK PICKS -->
+  <section class="section quick" aria-labelledby="quick-title">
+    <div class="section-head">
+      <h2 id="quick-title">Wet-your-appetite picks</h2>
+      <p>Tap one, e don enter your box. You fit still browse the full menu below.</p>
+    </div>
+    <div class="quick-row" id="quickRow"><!-- JS --></div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+    <div class="section-head menu-head">
+      <div>
+        <h2 id="menu-title">The Menu</h2>
+        <p class="menu-note">Prices na per pack as shown. Spice level na your choice — mild, sharp, or “I no dey fear”.</p>
+      </div>
+      <label class="search-box">
+        <span class="sr-only">Search menu</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="menuSearch" type="search" placeholder="Search puff puff, zobo…" autocomplete="off">
+      </label>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="Filter menu" id="filters">
+      <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-btn is-active">All chop</button>
+      <button type="button" role="tab" aria-selected="false" data-filter="smallchops" class="filter-btn">Small Chops</button>
+      <button type="button" role="tab" aria-selected="false" data-filter="platters" class="filter-btn">Platters &amp; Boxes</button>
+      <button type="button" role="tab" aria-selected="false" data-filter="snacks" class="filter-btn">Snacks</button>
+      <button type="button" role="tab" aria-selected="false" data-filter="drinks" class="filter-btn">Drinks</button>
+    </div>
+
+    <p class="results-note" id="resultsNote" aria-live="polite"></p>
+    <div class="menu-grid" id="menuGrid"><!-- JS renders cards --></div>
+    <div class="empty-state" id="emptyState" hidden>
+      <p class="empty-emoji" aria-hidden="true">🍗</p>
+      <h3>Nothing match that search</h3>
+      <p>Try “puff”, “samosa” or clear the search.</p>
+      <button class="btn btn-dark" type="button" id="clearSearchBtn">Clear search</button>
+    </div>
+  </section>
+
+  <!-- PARTY PACKS -->
+  <section class="section packs" id="packs" aria-labelledby="packs-title">
+    <div class="packs-inner">
+      <div class="packs-copy">
+        <p class="eyebrow-light">Owambe season is here</p>
+        <h2 id="packs-title">Party packs wey go<br>make your owambe<br><span class="hl-yellow">complete.</span></h2>
+        <p>Weddings, birthdays, office hangouts, naming ceremony — pick a tray, we fry am fresh on the morning of your event. 24 hours notice sweetest, but rush orders fit jam too.</p>
+        <ul class="packs-list">
+          <li><strong>Mini Chop Box — ₦18,000</strong><span>Feeds 10–15 guests</span></li>
+          <li><strong>Owambe Tray — ₦45,000</strong><span>Feeds 30–40 guests · most popular</span></li>
+          <li><strong>Big Madam Platter — ₦85,000</strong><span>Feeds 60+ guests, full spread</span></li>
+        </ul>
+        <div class="packs-ctas">
+          <button class="btn btn-yellow" type="button" data-add-pack="owambe-tray">Add Owambe Tray to box</button>
+          <a class="btn btn-outline-light" href="#faq">Party questions</a>
+        </div>
+        <p class="packs-fine">Custom mix? Talk to us on WhatsApp — we go adjust quantities to your budget.</p>
+      </div>
+      <figure class="packs-photo">
+        <img src="assets/img/party-pack.webp" alt="Large party tray of assorted small chops on a woven tray" width="1100" height="1100" loading="lazy">
+        <figcaption><strong>Owambe Tray</strong><span>samosa · spring rolls · puff puff · dodo skewers</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how" id="how" aria-labelledby="how-title">
+    <div class="section-head">
+      <h2 id="how-title">How e dey work</h2>
+      <p>Three simple steps. No long story.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <p class="step-emoji" aria-hidden="true">🍗</p>
+        <h3>Pick your chop</h3>
+        <p>Add items to your Chop Box. Choose pack size and how peppered you want am.</p>
+      </li>
+      <li class="step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <p class="step-emoji" aria-hidden="true">🔥</p>
+        <h3>We fry am fresh</h3>
+        <p>Nothing dey sit down since morning. We fry your order after you confirm am.</p>
+      </li>
+      <li class="step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <p class="step-emoji" aria-hidden="true">🛵</p>
+        <h3>Rider brings am hot</h3>
+        <p>Delivery across Lagos in 45–75 minutes. Pay on delivery or transfer sharp-sharp.</p>
+      </li>
+    </ol>
+    <div class="how-strip">
+      <div><strong>📍 Surulere</strong><span>kitchen &amp; pickup</span></div>
+      <div><strong>🕙 9am – 9pm</strong><span>Mon – Sat · Sun 12–8pm</span></div>
+      <div><strong>₦2,500</strong><span>delivery · free over ₦50k</span></div>
+      <div><strong>💳 Transfer / PoD</strong><span>pay how e convenient you</span></div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="section craft" aria-labelledby="craft-title">
+    <figure class="craft-photo">
+      <img src="assets/img/craft.webp" alt="Chafing dishes of party small chops and skewers ready to serve" width="1200" height="1200" loading="lazy">
+    </figure>
+    <div class="craft-copy">
+      <p class="eyebrow">From our Surulere kitchen</p>
+      <h2 id="craft-title">Made like mama<br>make am.</h2>
+      <p>Every batch na small-small, so e dey hot, crispy and fresh. Dough wey rise proper. Pepper wey we blend ourselves. No frozen shortcut, no “manage am”.</p>
+      <ul class="craft-points">
+        <li>Fresh dough every morning</li>
+        <li>Pepper blend made in-house</li>
+        <li>Packed hot, sealed tight</li>
+      </ul>
+      <a href="#menu" class="text-link">Order today’s fry <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="section-head">
+      <h2 id="reviews-title">Lagos people don chop am</h2>
+      <p>Real words from real bellies.</p>
+    </div>
+    <div class="reviews-grid">
+      <blockquote class="review">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>“The puff puff soft die. E still dey warm when rider reach Lekki. My office people finish am before meeting start.”</p>
+        <footer><strong>Funmi A.</strong><span>Lekki · Birthday order</span></footer>
+      </blockquote>
+      <blockquote class="review">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>“Owambe tray saved my sister’s traditional wedding. Samosa crunch, wings get fire, presentation clean gan.”</p>
+        <footer><strong>Chinedu O.</strong><span>Yaba · Owambe Tray</span></footer>
+      </blockquote>
+      <blockquote class="review">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>“I order every Friday for family movie night. Dodo and chin-chin na our weakness now.”</p>
+        <footer><strong>Yetunde B.</strong><span>Surulere · Weekly regular</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <h2 id="faq-title">Questions? We get answers</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>How fast be delivery?</summary>
+        <p>Inside Lagos, most orders reach in 45–75 minutes once we don confirm. Surulere, Yaba and nearby areas fit faster. For party trays, we advise 24 hours notice so we fit plan your fry properly.</p>
+      </details>
+      <details>
+        <summary>How I fit pay?</summary>
+        <p>Transfer before dispatch or pay on delivery (cash or transfer when rider arrives). We go confirm everything on WhatsApp before we fry.</p>
+      </details>
+      <details>
+        <summary>Una fit do custom party mix?</summary>
+        <p>Yes o. Tell us your guest count and budget on WhatsApp, we go arrange samosa, spring rolls, puff puff, wings, dodo and zobo to match.</p>
+      </details>
+      <details>
+        <summary>What if my order finish late or cold?</summary>
+        <p>Tell us same day and we go replace am or refund the affected item. Hot and fresh na our name — if we miss, we fix am.</p>
+      </details>
+      <details>
+        <summary>Una dey deliver outside Lagos?</summary>
+        <p>Na Lagos we dey for now. Party orders fit discuss travel within Lagos axis. States outside Lagos no yet.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Bell don knack. Chop now.</h2>
+    <p>Order before 2pm, chop by dinner. Your box dey wait.</p>
+    <a class="btn btn-primary btn-lg" href="#menu">Start my order</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand">CHOPBOX <span>NAIJA</span></p>
+      <p>Small chops &amp; party platters, fried fresh in Surulere, Lagos.</p>
+      <p class="footer-demo">Demo storefront — swap the WhatsApp number in <code>app.js</code> (<code>CONFIG.WHATSAPP</code>) with the real business line before going live.</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="footer-h">Shop</p>
+      <a href="#menu">Full menu</a>
+      <a href="#packs">Party packs</a>
+      <a href="#how">How to order</a>
+    </nav>
+    <div>
+      <p class="footer-h">Visit / Call</p>
+      <p>14 Adeniran Ogunsanya St,<br>Surulere, Lagos</p>
+      <p><a href="tel:+2348012345678">0801 234 5678</a><br><a href="https://wa.me/2348012345678" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+    </div>
+    <div>
+      <p class="footer-h">Hours</p>
+      <p>Mon – Sat: 9am – 9pm<br>Sunday: 12pm – 8pm</p>
+      <p>Lagos delivery:<br>45–75 mins avg.</p>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 ChopBox Naija · Made with fire in Lagos 🇳🇬 · <a href="#top">Back to top ↑</a></p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/2348012345678?text=Hello%20ChopBox%20Naija!%20I%20wan%20order%20chop." target="_blank" rel="noopener" aria-label="Chat with ChopBox Naija on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+  <span>Order on WhatsApp</span>
+</a>
+
+<!-- MOBILE CART BAR -->
+<button class="mobile-cart-bar" id="mobileCartBar" type="button" hidden>
+  <span><strong id="mobileBarCount">0 items</strong> · <span id="mobileBarTotal">₦0</span></span>
+  <span class="mobile-bar-cta">View box →</span>
+</button>
+
+<!-- CART DRAWER -->
+<div class="scrim" id="scrim" hidden></div>
+<section class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+  <div class="cart-head">
+    <div>
+      <h2 id="cartTitle">My Chop Box</h2>
+      <p id="cartHeadNote">Fresh fry, Lagos delivery</p>
+    </div>
+    <button class="close-btn" id="cartCloseBtn" type="button" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartBody">
+    <div class="empty-cart" id="emptyCart">
+      <p class="empty-emoji" aria-hidden="true">🧺</p>
+      <h3>Your box still empty o</h3>
+      <p>Add puff puff, samosa or a party tray and e go show here.</p>
+      <button class="btn btn-primary" type="button" id="emptyBrowseBtn">Browse menu</button>
+    </div>
+
+    <ul class="cart-items" id="cartItems"></ul>
+
+    <div class="free-delivery" id="freeDeliveryBox">
+      <p id="freeDeliveryText"></p>
+      <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <form class="checkout-form" id="checkoutForm" novalidate>
+      <h3>Your details</h3>
+      <label>Your name *
+        <input name="name" required autocomplete="name" placeholder="e.g. Adaeze Okafor">
+      </label>
+      <label>WhatsApp number *
+        <input name="phone" required type="tel" inputmode="tel" autocomplete="tel" placeholder="0803 000 0000">
+      </label>
+      <div class="form-row">
+        <label>Delivery area *
+          <input name="area" required placeholder="e.g. Lekki Phase 1">
+        </label>
+        <label>When you want am?
+          <select name="when">
+            <option value="As soon as possible">As soon as possible</option>
+            <option value="Today evening">Today evening</option>
+            <option value="Tomorrow">Tomorrow</option>
+            <option value="Party / event day (we go confirm)">Party / event day</option>
+          </select>
+        </label>
+      </div>
+      <label>Date (for party orders)
+        <input name="date" type="date">
+      </label>
+      <label>Anything we should know?
+        <textarea name="note" rows="2" placeholder="Extra pepper, no onion, surprise birthday…"></textarea>
+      </label>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="subtotalEl">₦0</dd></div>
+        <div><dt>Delivery (Lagos)</dt><dd id="deliveryEl">—</dd></div>
+        <div class="totals-grand"><dt>Total to confirm</dt><dd id="grandEl">₦0</dd></div>
+      </dl>
+      <p class="totals-note">Delivery fee confirmed on WhatsApp based on your area. Orders over ₦50,000 get free Lagos delivery.</p>
+      <button class="btn btn-whatsapp btn-block" type="submit" id="whatsappBtn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+        Send order on WhatsApp
+      </button>
+      <p class="checkout-fine">Payment: transfer or pay on delivery. We go confirm your order before we fry.</p>
+    </form>
+  </div>
+</section>
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
