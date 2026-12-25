@@ -99,7 +99,7 @@ function renderQuick(){
   row.innerHTML = picks.map(p=>`
     <button type="button" class="quick-card" data-quick-add="${p.id}" aria-label="Add ${escapeHtml(p.name)} to box">
       <img src="${p.img}" alt="" width="400" height="300" loading="lazy">
-      <span class="quick-card-body"><strong>${escapeHtml(p.name)}</strong><span class="q-price">${naira(p.price)}</span><br><span class="q-add">Add to box +</span></span>
+      <span class="quick-card-body"><strong>${escapeHtml(p.name)}</strong><span class="q-price">${naira(p.price)}</span><span class="q-add">Add to box +</span></span>
     </button>`).join("");
 }
 
@@ -259,7 +259,7 @@ $("#checkoutForm").addEventListener("submit", (e) => {
   const delivery = free ? 0 : CONFIG.DELIVERY_FEE;
   const lines = entries.map(({product:p, qty}) => `• ${p.name} (${p.pack}) x${qty} — ${naira(p.price*qty)}`).join("\n");
   const msg = [
-    `Hello ChopBox Naija! I wan order chop.`,
+    `Hello ChopBox Naija! I wan order chops.`,
     ``,
     `Name: ${name}`,
     `WhatsApp: ${phone}`,
